@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Szymon Szumanski</title>
+    <link rel="stylesheet" href="Styles/styles.css">
+    <link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+  </head>
+
+  <body>
+
+    <nav id="navbar" class="container">
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#o-mnie">About me</a></li>
+        <li><a href="#pasje">Interests</a></li>
+        <li><a href="#umiejetnosci">Skills</a></li>
+        <li><a href="#projekty">Projects</a></li>
+        <li><a href="#kontakt">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header>
+      <img src="Images/profilowe.JPG" alt="Profilowe">
+      <h1>
+        Hi, I'm Szymon, a Data Science, Econometrics and Machine Learning enthusiast
+      </h1>
+      <p>
+        I turn raw data into useful insight
+      </p>
+      <a href="#projekty" class="cta-button">See my projects</a>
+    </header>
+
+    <div class="container-main">
+
+      <div id="o-mnie" class="container reveal">
+        <h2>
+          About me
+        </h2>
+        <p>
+          I'm a second-year Computer Science and Econometrics student at AGH University of Krakow, and Vice-Chair of the
+          "Ekonometryk" Student Research Society. My main academic and professional interests center on Data Science and
+          Machine Learning. I'm currently working on my bachelor's thesis on building a synthetic business-cycle indicator
+          for Poland, and I'm actively looking for internship opportunities in data analytics.
+        </p>
+
+        <table>
+          <tr> 
+            <th> University </th>
+            <th> Field of study </th>
+            <th> Years </th>
+          </tr>
+          <tr>
+            <td>AGH</td>
+            <td>Computer Science and Econometrics</td>
+            <td>2024 - present</td>
+          </tr>
+        </table>
+      </div>
+
+      <div id="pasje" class="container reveal">
+        <h2> Interests and growth </h2>
+        
+        <div class="projects-wrapper">
+          
+          <div>
+            <img src="Images/lotnictwo.jpeg" alt="Aviation" class="project-img">
+            <div class="project-content">
+              <h3> Aviation </h3>
+              <p>Working with procedures and complex systems builds precision and attention to detail in me — qualities that are essential for writing clean code and analyzing data.</p>
+            </div>
+          </div>
+
+          <div>
+            <img src="Images/zeglarstwo.jpeg" alt="Sailing" class="project-img">
+            <div class="project-content">
+              <h3> Sailing </h3>
+              <p>Sailing teaches me to make decisions under changing conditions and to plan strategically, which helps me stay calm while solving project problems.</p>
+            </div>
+          </div>
+
+          <div>
+            <img src="Images/sport.jpg" alt="Sport" class="project-img">
+            <div class="project-content">
+              <h3> Sport </h3>
+              <p>Regular strength training and running build iron discipline and teach me to manage my time effectively, which carries over into my performance in analytical work.</p>
+            </div>
+          </div>
+
+        </div> 
+      </div>
+
+      <div id="umiejetnosci" class="container reveal">
+        <h2>Skills</h2>
+        
+        <div class="skills-category">
+          <h3>Data Science / Analytics</h3>
+          <div class="skills-tags">
+            <span>R language</span>
+            <span>Python</span>
+            <span>Statistical analysis</span>
+            <span>Machine Learning</span>
+            <span>Data processing</span>
+          </div>
+        </div>
+
+        <div class="skills-category">
+          <h3>Management and soft skills</h3>
+          <div class="skills-tags">
+            <span>Event organization</span>
+            <span>Team leadership</span>
+            <span>Sponsor relationship coordination</span>
+          </div>
+        </div>
+
+        <div class="skills-category">
+          <h3>Languages</h3>
+          <div class="skills-tags">
+            <span>English (C1)</span>
+            <span>Polish (native)</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div id="projekty" class="container reveal">
+        <h2> Projects and experience </h2>
+
+        <h3 class="exp-subheading">Experience gained</h3>
+        <div class="projects-wrapper">
+
+          <div>
+            <img src="Images/barbórkowa.JPEG" alt="AGH Barbórka Conference" class="project-img">
+            <div class="project-content">
+              <h3> AGH Barbórka Conference </h3>
+              <p>Spoke twice at student research sessions, presenting analytical research findings and the construction of econometric models.</p>
+              <div class="project-skills">
+                <span>Public speaking</span>
+                <span>Presenting research findings</span>
+                <span>Confidence</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <img src="Images/gus.png" alt="GUS Training">
+            <div class="project-content">
+              <h3> GUS Training: Thematic Maps </h3>
+              <p>Certified training run by the Polish Central Statistical Office (GUS), covering hands-on spatial data visualization and the use of local data.</p>
+              <div class="project-skills">
+                <span>Spatial data visualization</span>
+                <span>GIS tools</span>
+                <span>Self-directed learning</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <img src="Images/Konferencja.JPEG" alt="Cracow Data Science Conference" class="project-img">
+            <div class="project-content">
+              <h3> Cracow Data Science Conference </h3>
+              <p>Lead organizer of a nationwide academic event, responsible for logistics management and securing partners and sponsors.</p>
+              <div class="project-skills">
+                <span>Teamwork</span>
+                <span>Partner and sponsor acquisition</span>
+                <span>Project management</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="exp-subheading">Currently developing</h3>
+        <div class="projects-wrapper">
+
+          <div>
+            <img src="Images/Wskaźnikvskoniunktura.png" alt="Business Cycle Indicator" class="project-img">
+            <div class="project-content">
+              <h3> Synthetic business-cycle indicator </h3>
+              <p>Bachelor's thesis project studying online activity to build an indicator that assesses and forecasts Poland's business cycle.</p>
+              <div class="project-skills">
+                <span>Econometric modeling</span>
+                <span>Time series analysis</span>
+                <span>Research work</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <img src="Images/coursera.png" alt="Coursera course: IBM Machine Learning with Python" class="project-img logo-fit">
+            <div class="project-content">
+              <h3> IBM Machine Learning with Python (Coursera) </h3>
+              <p>Certified IBM course covering how to build machine learning models in Python — from regression and classification through clustering to recommender systems.</p>
+              <div class="project-skills">
+                <span>Scikit-learn</span>
+                <span>Supervised and unsupervised models</span>
+                <span>Self-directed learning</span>
+              </div>
+            </div>
+        </div>
+      </div>
+
+      <div id="kontakt" class="container reveal">
+        <h2> Contact </h2>
+        <p>I'd be glad to talk about collaboration or internship opportunities in data analytics. The easiest way to reach me is via LinkedIn, email or phone.</p>
+        <div class="contact-links">
+          <a href="mailto:szymon.szumanski9@gmail.com"><img src="Images/gmail.png" alt="mail"></a>
+          <a href="https://www.linkedin.com/in/szymon-szumanski/"> <img src="Images/linkedin.png" alt="linkedin"> </a>
+          <a href="tel:+48735963069" aria-label="phone">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.85 21 3 13.15 3 3.5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="https://github.com/Szymon-Szumanski/Data-Science-Portfolio-" aria-label="github"><img src="Images/GitHub.png" alt="github"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>Szymon Szumański, 2026©</p>
+      <p id="zegar"></p>
+    </footer>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

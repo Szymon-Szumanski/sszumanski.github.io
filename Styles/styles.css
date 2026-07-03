@@ -1,0 +1,349 @@
+:root{
+    --bg-color: #121212;
+    --panel-color: #1E1E1E;
+    --accent-color: #00ADB5;
+    --text-color: #EEEEEE;
+}
+
+body { 
+    margin: 0; 
+    padding: 0; 
+    background-color: 
+    var(--bg-color); 
+    color: var(--text-color); 
+    font-family: sans-serif; 
+}
+
+p, li {
+    line-height: 1.6;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    color: var(--accent-color);
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: var(--bg-color);
+    padding: 20px 0;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: var(--accent-color); /* Tutaj zmieniamy na Twój morski kolor */
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500; /* Dodałem 500, żeby tekst był ciut bardziej czytelny */
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #ffffff; /* Po najechaniu na link, kolor zmieni się na biały */
+}
+
+#kontakt a {
+    display: inline-block;
+    margin-right: 20px;
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+#kontakt a:hover {
+    color: #fff;
+}
+
+#kontakt img,
+#kontakt svg {
+    height: 35px;
+    width: auto;
+    margin-right: 20px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+    color: var(--accent-color);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#kontakt a:hover img,
+#kontakt a:hover svg {
+    transform: scale(1.15);
+}
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: #888;
+    font-size: 0.9rem;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--panel-color);
+    margin-bottom: 20px;
+}
+
+.skills-category {
+    margin-bottom: 25px;
+}
+
+.skills-category h3 {
+    color: var(--text-color);
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight: normal;
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+}
+
+.skills-tags span {
+    background-color: #2a2a2a;
+    color: var(--text-color);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid #333;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.skills-tags span:hover {
+    background-color: var(--panel-color);
+    border-color: var(--accent-color);
+    cursor: default;
+}
+
+#projekty {
+    display: block;
+}
+
+.exp-subheading {
+    color: var(--accent-color);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    margin: 30px 0 15px;
+}
+
+.exp-subheading:first-of-type {
+    margin-top: 10px;
+}
+
+.project-skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.project-skills span {
+    background-color: #1E1E1E;
+    color: var(--accent-color);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    border: 1px solid #333;
+}
+
+.projects-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.projects-wrapper > div {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects-wrapper > div:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 173, 181, 0.2);
+}
+
+.projects-wrapper img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: top;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.projects-wrapper img.logo-fit {
+    object-fit: contain;
+    padding: 30px;
+    background-color: #1a1a1a;
+}
+
+.project-content {
+    padding: 25px;
+    flex-grow: 1; 
+}
+
+.project-content h3 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+.project-content p {
+    text-align: center;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    margin: 0 auto 30px auto;
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--panel-color);
+    border-bottom: 3px solid var(--accent-color);
+    margin-bottom: 30px;
+}
+
+header img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent-color);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    margin-left: 20px;
+}
+
+.hamburger span {
+    width: 30px;
+    height: 3px;
+    background-color: var(--accent-color);
+    transition: 0.3s ease;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: var(--accent-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #008b91;
+    transform: scale(1.05);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#zegar {
+    margin-top: 20px;
+    font-family: monospace;
+    color: var(--accent-color);
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+    .hamburger {
+        display: flex;
+    }
+
+    #navbar ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--bg-color);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding-bottom: 15px;
+    }
+
+    #navbar ul.active {
+        display: flex;
+    }
+
+    .projects-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
